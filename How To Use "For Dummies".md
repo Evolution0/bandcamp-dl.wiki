@@ -1,6 +1,6 @@
 Disclaimer: Please support Bandcamp artists; as they make their hard work available for reasonable price!
 
-Warning:If you have Python 3 installed, you may run into problems with the libaries. For beginners, I would recommend uninstalling Python 3 and 2 and re-installing if you are running into problems with packages not being found. If you need both, be prepared to google around. This may be helpful: https://stackoverflow.com/questions/10763440/how-to-install-python3-version-of-package-via-pip
+Note:If you have Python 3 installed, you may run into problems with the libaries. For beginners, I would recommend uninstalling Python 3 and 2 and re-installing if you are running into problems with packages not being found. If you need both, be prepared to google around. This may be helpful: https://stackoverflow.com/questions/10763440/how-to-install-python3-version-of-package-via-pip
 
 Step 1: Install Python2.7 (to a path like C:\Python27\)
 https://www.python.org/download/releases/2.7.8/
