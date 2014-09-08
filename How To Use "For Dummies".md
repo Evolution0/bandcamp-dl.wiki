@@ -1,4 +1,4 @@
-Disclaimer: Please support Bandcamp artists; especially ones who make their hard work available for reasonable price!
+Disclaimer: Please support Bandcamp artists; as they make their hard work available for reasonable price!
 
 Install Python (to a path like C:\Python27\)
 https://www.python.org/download/releases/2.7.8/
