@@ -31,7 +31,7 @@ With that in place, you can now start the Python interpreter on any command prom
 
 Hopefully one of those methods worked for you.
 
-Install pip, follow the link's instructions. 
+Step 2: Install pip, follow the link's instructions. 
 from https://pip.pypa.io/en/latest/installing.html
 A basic summary, though: 
 Download  get-pip.py https://bootstrap.pypa.io/get-pip.py  to your  Python folder on the C: drive
@@ -41,20 +41,20 @@ cd C:\Python27\
 python get-pip.py
 ```
 
-If your global variable was set correctly, you should be able to run 
+Step 3: If your global variable was set correctly, you should be able to run 
 ```
 pip install mutagen BeautifulSoup4 requests slimit docopt wgetter slugify
 ```
 to install the dependencies for this script. If you run other scripts, you may have to pip install other packages.
 
-Now, download the repository to your C: drive (or any other location, just be comfortable with getting there using cd in command prompt)
+Step 4: Now, download the repository to your C: drive (or any other location, just be comfortable with getting there using cd in command prompt)
 
 I recommend my fork of the bandcamp downloader to fix artist/album metadata reading in Windows 8 and Windows Media Player (until the fork gets merged back)  https://github.com/Bendito999/bandcamp-dl/archive/master.zip
 However, here is the main repository file for when the patches get merged (if you want to use it instead): https://github.com/iheanyi/bandcamp-dl/archive/master.zip
 
-Extract out the bandcamp-dl folder to your C:\ using Windows Explorer (or extract the entire archive to a "bandcamp" folder somewhere else, such as in your "Music" directory)
+Extract out the bandcamp-dl folder to your C:\ using Windows Explorer (or extract the entire archive to a "bandcamp" folder somewhere else, such as in your "Music" directory, especially if C: is giving permission issues)
 
-Then, navigate to your bandcamp-dl folder using Command Prompt
+Step 5: Then, navigate to your bandcamp-dl folder using Command Prompt
 
 It should contain, with a number of other files, "bandcamp-dl.py"
 
