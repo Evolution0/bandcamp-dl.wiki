@@ -1,6 +1,6 @@
 Disclaimer: Please support Bandcamp artists; as they make their hard work available for reasonable price!
 
-Note:If you have Python 3 installed, you may run into problems with the libaries. For beginners, I would recommend uninstalling Python 3 and 2 and re-installing if you are running into problems with packages not being found. If you need both, be prepared to google around. This may be helpful: https://stackoverflow.com/questions/10763440/how-to-install-python3-version-of-package-via-pip
+Note:If you have Python 3 installed, you may run into problems with the libraries. For beginners, I would recommend uninstalling Python 3 and 2 and re-installing if you are running into problems with packages not being found. If you need both, be prepared to Google around. This may be helpful: https://stackoverflow.com/questions/10763440/how-to-install-python3-version-of-package-via-pip
 
 Step 1: Install Python2.7 (to a path like C:\Python27\)
 https://www.python.org/download/releases/2.7.8/
@@ -13,8 +13,8 @@ python C:\Python27\Tools\Scripts\win_add2path.py
 ```
 (2nd More reliable/manual option)-From http://www.aaronstannard.com/post/2012/08/17/How-to-Setup-a-Proper-Python-Environment-on-Windows.aspx
 
-Add the Python 2.7 Directory to your System Path Environment Variable
-In order to make it so you can access Python via any command line prompt (and not just the Python-specific one), you’ll need to add the newly-installed Python 2.7 directory to your “Path” system environment variable. This makes it easier to access Python and run scripts in whatever shell you’re using to using (Command Prompt, PowerShell, and my personal favorite: Git Bash.)
+Add the Python 2.7 Directory to your System Path Environment Variable. 
+In order to access Python via any command line prompt (and not just the Python-specific one), you’ll need to add the newly-installed Python 2.7 directory to your “Path” system environment variable. This makes it easier to access Python and run scripts in whatever shell you’re using to using (Command Prompt, PowerShell, and my personal favorite: Git Bash.)
 So, go to Control Panel –> System Properties –> Environment Variables and select the PATH variable from the list below:
 
 
