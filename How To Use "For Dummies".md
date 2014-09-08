@@ -5,7 +5,7 @@ Note:If you have Python 3 installed, you may run into problems with the libaries
 Step 1: Install Python2.7 (to a path like C:\Python27\)
 https://www.python.org/download/releases/2.7.8/
 
-2 options to setup system path
+2 options to setup system path: 
 (Easy) Open administrator command prompt, and run 
 ```
 cd C:\Python27\
