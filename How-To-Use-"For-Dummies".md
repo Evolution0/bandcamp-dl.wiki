@@ -1,5 +1,7 @@
 Disclaimer: Please support Bandcamp artists; as they make their hard work available for reasonable price! This program will only download 128k MP3's (good enough for a "preview"); purchase the artists work for 320k and FLAC's!
 
+Edit: Some of the PIP installation section may not be necessary with new versions of python, you may find that the "pip" commands work anyway without explicitly "setting it up"
+
 Note:If you have Python 3 installed, you may run into problems with the libraries. For beginners, I would recommend uninstalling Python 3 and 2 and re-installing if you are running into problems with packages not being found. If you need both, be prepared to Google around. This may be helpful: https://stackoverflow.com/questions/10763440/how-to-install-python3-version-of-package-via-pip
 
 Step 1: Install Python2.7 (to a path like C:\Python27\)
