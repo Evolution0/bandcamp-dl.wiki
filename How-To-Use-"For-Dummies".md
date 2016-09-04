@@ -45,9 +45,13 @@ python get-pip.py
 
 Step 3: If your global variable was set correctly, you should be able to run 
 ```
-pip install mutagen BeautifulSoup4 requests slimit docopt wgetter slugify
+pip install mutagen BeautifulSoup4 requests slimit docopt wgetter slugify lxml
 ```
-to install the dependencies for this script. If you run other scripts, you may have to pip install other packages.
+to install the dependencies for this script. If lxml reports errors, download it from here http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
+Then install it with
+```
+pip install lxml-3.6.4-cp27-cp27m-win_amd64.whl
+```
 
 Step 4: Now, download the repository to your C: drive (or any other location, just be comfortable with getting there using cd in command prompt)
 
