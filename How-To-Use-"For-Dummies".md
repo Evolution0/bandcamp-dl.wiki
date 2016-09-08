@@ -47,7 +47,9 @@ Step 3: If your global variable was set correctly, you should be able to run
 ```
 pip install mutagen BeautifulSoup4 requests slimit docopt wgetter slugify lxml
 ```
-to install the dependencies for this script. If lxml reports errors, download it from here http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
+to install the dependencies for this script. If lxml reports errors, try installing Microsoft Visual C++ Compiler for Python 2.7
+
+Alternatively, download a precompiled lxml from here http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
 Then install it with
 ```
 pip install lxml-3.6.4-cp27-cp27m-win_amd64.whl
