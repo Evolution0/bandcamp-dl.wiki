@@ -1,9 +1,9 @@
-Disclaimer: Please support Bandcamp artists; as they make their hard work available for reasonable price! This program will only download 128k MP3's (good enough for a "preview"); purchase the artists work for 320k and FLAC's!
+Disclaimer: Please support Bandcamp artists; as they make their hard work available for reasonable price! This program will only download 128k MP3's (good enough for a "preview"); purchase the artist's work for 320k and FLAC!
 
 Note:If you have Python 3 installed, you may run into problems with the libraries. For beginners, I would recommend uninstalling Python 3 and 2 and re-installing if you are running into problems with packages not being found. If you need both, be prepared to Google around. This may be helpful: https://stackoverflow.com/questions/10763440/how-to-install-python3-version-of-package-via-pip
 
 Step 1: Install Python2.7 (to a path like C:\Python27\)
-https://www.python.org/download/releases/2.7.8/
+https://www.python.org/download/
 
 2 options to setup system path: 
 (Easy) Open administrator command prompt, and run 
@@ -31,7 +31,6 @@ With that in place, you can now start the Python interpreter on any command prom
 
 Hopefully one of those methods worked for you.
 
-
 Edit: Some of the PIP installation section may not be necessary with new versions of python, you may find that the "pip" commands work anyway without explicitly "setting it up". Try going to step 3.
 Step 2: Install pip, follow the link's instructions. 
 from https://pip.pypa.io/en/latest/installing.html
@@ -57,8 +56,7 @@ pip install lxml-3.6.4-cp27-cp27m-win_amd64.whl
 
 Step 4: Now, download the repository to your C: drive (or any other location, just be comfortable with getting there using cd in command prompt)
 
-I recommend my fork of the bandcamp downloader to fix artist/album metadata reading in Windows 8 and Windows Media Player (until the fork gets merged back)  https://github.com/Bendito999/bandcamp-dl/archive/master.zip
-However, here is the main repository file for when the patches get merged (if you want to use it instead): https://github.com/iheanyi/bandcamp-dl/archive/master.zip
+https://github.com/iheanyi/bandcamp-dl/archive/master.zip
 
 Extract out the bandcamp-dl folder to your C:\ using Windows Explorer (or extract the entire archive to a "bandcamp" folder somewhere else, such as in your "Music" directory, especially if C: is giving permission issues)
 
@@ -70,7 +68,6 @@ An example of download using default settings,
 ```
 python bandcamp-dl.py https://sdoggingsworth.bandcamp.com/album/snacks-hugs-and-rock-n-roll
 ```
-Please support this artist, though, he is very deserving!
 
 However, when I download, I don't like having the track number in the title (as it is already in the metadata). To change the naming structure, I use the --template command
 ```
