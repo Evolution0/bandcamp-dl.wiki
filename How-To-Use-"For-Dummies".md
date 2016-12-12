@@ -1,3 +1,5 @@
+Note: This is for older versions that needed to be manually setup; the readme may describe simpler methods.
+
 Disclaimer: Please support Bandcamp artists; as they make their hard work available for reasonable price! This program will only download 128k MP3's (good enough for a "preview"); purchase the artist's work for 320k and FLAC!
 
 Note:If you have Python 3 installed, you may run into problems with the libraries. For beginners, I would recommend uninstalling Python 3 and 2 and re-installing if you are running into problems with packages not being found. If you need both, be prepared to Google around. This may be helpful: https://stackoverflow.com/questions/10763440/how-to-install-python3-version-of-package-via-pip
