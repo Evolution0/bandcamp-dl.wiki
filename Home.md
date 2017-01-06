@@ -1,3 +1,5 @@
-Welcome to the bandcamp-dl wiki!
+Welcome to the Bandcamp-dl wiki!
 
-For a guide on setting up a python environment in Windows to run this script, along with other pitfalls complete newbs might run into, see the "For Dummies" guide. Please edit it if (when) things need clarifying better, or if you have tips to run this script in your situation.
+For a guide on setting up Python in Windows to run Bandcamp-dl, see the **[How To Use "For Dummies"](https://github.com/iheanyi/bandcamp-dl/wiki/How-To-Use-%22For-Dummies%22)** guide.
+
+Feel free to edit if/when things need clarifying or are simply out of date.
