@@ -22,8 +22,9 @@
 
 ---
 ### Examples:
-> Note: bandcamp-dl downloads to the current working directory, you can specify a download location with: `--base-dir=/path/to/a/directory/`
+> Note: bandcamp-dl downloads to the current working directory, you can specify a download location with: `--base-dir=/path/to/a/directory/`  
 
+&nbsp;  
 Standard album download:
 ```
 bandcamp-dl https://sdoggingsworth.bandcamp.com/album/snacks-hugs-and-rock-n-roll
