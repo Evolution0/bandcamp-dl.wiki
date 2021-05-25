@@ -7,10 +7,10 @@
       * [Download and run the latest Python 3 installer.](https://www.python.org/downloads/)
       * Select "Add Python 3.x to PATH" at the bottom of the installer.
 
-> Versions of Bandcamp-dl prior to 0.0.7 support Python 2.7.12+
+> Versions of Bandcamp-dl prior to 0.0.7 supported Python > 3 however changes to Bandcamp itself cause them to no longer function. 
 
 **Install Bandcamp-dl:**
-   * Via PIP: `pip install bandcamp-downloader`
+   * Via PIP: `pip3 install bandcamp-downloader`
    * From source:
       * Clone the project or download and extract the zip.
       * cd to the project directory containing the setup.py.
